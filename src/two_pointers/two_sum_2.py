@@ -1,3 +1,9 @@
+from main import SpaceComplexity, TimeComplexity
+
+TIME_COMPLEXITY = TimeComplexity.LINEAR
+SPACE_COMPLEXITY = SpaceComplexity.CONSTANT
+
+
 class Solution:
     def twoSum(self, numbers: list[int], target: int) -> list[int]:
         l = 0
